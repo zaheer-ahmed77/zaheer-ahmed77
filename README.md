@@ -88,8 +88,10 @@ My work spans modern frontend development, scalable backend systems, databases, 
 
 ## Education
 
-**Bachelor of Engineering, Software Engineering**  
-Mehran University of Engineering and Technology (MUET), Jamshoro  
+**Bachelor of Engineering, Software Engineering**
+
+Mehran University of Engineering and Technology (MUET), Jamshoro
+
 December 2022 – November 2026
 
 ---
