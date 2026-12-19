@@ -139,10 +139,10 @@ I design and build scalable web platforms, multi-model AI agents, RAG pipelines,
 
 I am always interested in discussing full-stack engineering, AI products, open-source collaboration, and impactful software.
 
-**Portfolio:** [zaheer.tech](https://zaheer.tech)  
-**LinkedIn:** [linkedin.com/in/zaheer-ahmed77](https://linkedin.com/in/zaheer-ahmed77)  
-**Email:** [za5528788@gmail.com](mailto:za5528788@gmail.com)  
-**GitHub:** [github.com/zaheer-ahmed77](https://github.com/zaheer-ahmed77)
+- **Portfolio:** [zaheer.tech](https://zaheer.tech)
+- **LinkedIn:** [linkedin.com/in/zaheer-ahmed77](https://linkedin.com/in/zaheer-ahmed77)
+- **Email:** [za5528788@gmail.com](mailto:za5528788@gmail.com)
+- **GitHub:** [github.com/zaheer-ahmed77](https://github.com/zaheer-ahmed77)
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=zaheer-ahmed77&label=Profile%20Views&style=for-the-badge&color=2563EB"/>
